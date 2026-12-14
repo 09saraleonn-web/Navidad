@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8" data-keep="">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" data-keep="">
+<title data-keep="">Amigo invisible en familia</title>
+<meta name="claude:search" content="Página para el sorteo del amigo invisible (Secret Santa) de una familia. Cada persona escribe su nombre y su clave de dos cifras y descubre a quién le toca regalar. Al final hay un panel de administración protegido con contraseña para introducir participantes y claves, sortear y comprobar que el reparto no tiene errores. Aspecto navideño, rojo y verde." data-keep="">
+<style data-keep="">
+:root{--bg:#fbf6ef;--card:#ffffff;--ink:#2b2622;--mute:#7a6f66;--acc:#c8372d;--acc-ink:#ffffff;--grn:#1f6f50;--line:#e6dccf;--ok:#1f7a4d;--bad:#b3261e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1715;--card:#26201d;--ink:#f3ebe3;--mute:#a79b90;--acc:#e5584d;--acc-ink:#1b1715;--grn:#5fc298;--line:#3a312c;--ok:#5fc298;--bad:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1715;--card:#26201d;--ink:#f3ebe3;--mute:#a79b90;--acc:#e5584d;--acc-ink:#1b1715;--grn:#5fc298;--line:#3a312c;--ok:#5fc298;--bad:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+main{max-width:560px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:2rem;margin:.2em 0 .1em;text-align:center;line-height:1.15}
+h2{font-size:1.2rem;margin:0 0 .6em}
+.sub{text-align:center;color:var(--mute);margin:0 0 22px}
+.emoji{text-align:center;font-size:2.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+label{display:block;font-weight:bold;margin:12px 0 6px}
+label:first-child{margin-top:0}
+input,textarea{width:100%;font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:170px;resize:vertical}
+button{font:inherit;font-weight:bold;cursor:pointer;border:0;border-radius:10px;padding:12px 18px;background:var(--acc);color:var(--acc-ink);margin-top:12px;width:100%}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button.grn{background:var(--grn);color:var(--bg)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.res{margin-top:16px;text-align:center;padding:16px;border-radius:12px;background:var(--bg);border:1px dashed var(--line)}
+.res .big{font-size:2rem;font-weight:bold;color:var(--acc);margin-top:4px;word-break:break-word}
+.res.bad{color:var(--bad)}
+.foot{text-align:center;margin-top:36px;padding-top:20px;border-top:1px solid var(--line)}
+.foot button{width:auto;background:transparent;color:var(--mute);font-weight:normal;font-size:.9rem;margin:0}
+ul.chk{list-style:none;padding:0;margin:10px 0}
+ul.chk li{padding:6px 0;border-bottom:1px solid var(--line)}
+.ok{color:var(--ok)}.no{color:var(--bad)}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+td,th{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line)}
+.small{font-size:.88rem;color:var(--mute);margin-top:8px}
+.msg{margin-top:10px;font-size:.95rem}
+</style></head><body><div id="app"></div><script type="application/json" id="data">{"u":[{"n":"teo","c":"XKDdpgxTQBJ54aS5wFaTy/T8z24A67CofStcqzDRHtQhVlSJvcPmdSSn2smCOkM6SecIASlSJkAZnWGkLig7B6QR"},{"n":"sara leon","c":"bF5y76vH0hbwrZ744S+w8gYhb97M5UsRDqWXv69vTAkResMGnsN4jdq0vcoiPK34YsJdB3eJQ6jMHzEr2cRzfQdRJi2yCC0JP03W"},{"n":"david","c":"mtldiJ7y4apucch4f0IxTaxMdgJBH7RhoWKx2V/SVzkhxQxpEQvNp61QVMtU096a0ZqiZSgNmGXk94lbZjZVywoT/lUJK/KE"},{"n":"johana","c":"DduQXidGHSk/7Ch8OKuH6xkwz/LitlOan6eOMLGbCNOFgk3qvU2UU6R+3YOxxLuEwXtJBeaotgRh6MLi5FJRpOfnj5o="},{"n":"sebastian","c":"y6u8JP/iQR6zS4QkPRIZ2jyYFL6qXTFQVL4PW1F7K0lLUJIarF/99Gtcdw+usnvbqZ2lAtiLlPyDw7vc03zgFiCLbKaN0Cc="},{"n":"hugo","c":"8u7GAYDfiXH5D0L2SszUmjMyBR6T6/ILizvpzeRZ1WDNzEcTbrvcxwbkTJW3ARcLQFWCmKuCoPelgzaZUj7WXKfP0STBfjg="},{"n":"leo","c":"glmeDx4RJ9FMaiLgiNWdcv4cvg9PQU3bfNgAuH6n5u8fmzXPoAlCRmL34JO0lwy82jTJpmDXgafzaj15tyfPXFWt9l9LZCnDSoAV"},{"n":"nathalie","c":"7w+UpzaaixiRUb9WK+RbpCewyAz3ztaY9ukC9/XmoyI+NBZQxTfDjym5F754GlWhxQFxkJBV61xSA8wLsqvty5AcaAU+YiX4rH3C5Sc="},{"n":"cesareo","c":"lYwd4sC5uvT8bZSt9fCRb3usJThpnBcYK4iys2DqHmqhLPbDUdAb81sFClKEGCqxB7BVoYuAwvN7H1yoSHI/J0dKWii0+HhcWYeIjyeJC/c="},{"n":"ana rosa","c":"s5V9fok2i0JjmRuMKvd1KGD/Nv/lbAhqSM55SsEx49LtmjUGLXApp0r5xs5kXDGstmPjaWEcnEJLhOQ/XjKE0Kk78VXxQjFb"},{"n":"ana villagra","c":"cp6Mf6m4Q29zot1pIEeuwLN4+aZGuNYfd59JRbRnlhrSgVa2HdIdZg5wdhSDgRcFC7wAwxA3T/9sIdG2aQCWuG66dHRZDBZ7f20RzGNU4A=="},{"n":"eduardo","c":"VnRm4cKQX9+Q2G5k+bPVHI1DXg4R1v89cqd9ewQHZSY85BK95r3tHjrPrqIq34pe9vaGgd09P2FNEKjt6rq/PGwb3Xyp9Tc="},{"n":"bruno","c":"aJoSdJSffMl8zVLob7nhXGo36CrDKE7EczehZhXj8cd7gZ622hth3KiLDgnKBogtO/J/Gjvt0xsyUP5/Q6fsWo3BFWnpsxyGFA=="},{"n":"sara (italia)","c":"WSEbopuBJLG5qXZIDs9uw5Zl0PwAJQzBEOtAlXJorYw5osUbGLHCIrR/70na82wjdqZta4kUZidSNjJFirQ4ReOZ/yM8U8Yu7bOqI1vTBU="}],"m":"nJCcCTKuS/Cj276E22
